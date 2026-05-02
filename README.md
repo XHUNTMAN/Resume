@@ -1,2 +1,2 @@
 # Resume
-Interactive reume
+Interactive resume
